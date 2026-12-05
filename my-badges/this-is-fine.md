@@ -5,7 +5,6 @@
 Pull requests:
 
 - <a href="https://github.com/AlekSi/golang-tip/pull/123">#123</a>: Bump timeout and schedule
-- <a href="https://github.com/FerretDB/FerretDB/pull/5584">#5584</a>: Bump deps
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
