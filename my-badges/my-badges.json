@@ -145,12 +145,5 @@
     "desc": "I closed an issue that was open for 10 years",
     "body": "Issues:\n\n- <a href=\"https://github.com/brianmario/yajl-ruby/issues/29\">#29</a>: Benchmark results for small files in README",
     "image": "https://my-badges.github.io/my-badges/old-issue-10.png"
-  },
-  {
-    "id": "public-keys-1",
-    "tier": 1,
-    "desc": "I have one public key",
-    "body": "",
-    "image": "https://my-badges.github.io/my-badges/public-keys-1.png"
   }
 ]
